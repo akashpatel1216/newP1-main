@@ -1,0 +1,65 @@
+[
+  {
+    "Id": "2406c7b4-aecc-4d36-b22d-313e35c0c61e",
+    "Username": "testplayer",
+    "PasswordHash": "sDf5kQfwHuJJqgvoVN2cxGimMKaNoG4HG4dcTZnkcB0=",
+    "Salt": "/G5QeA9O1ZcDx7EnBFmM/A==",
+    "CreatedAt": "2026-02-28T20:55:55.7006910Z"
+  },
+  {
+    "Id": "1acb08b8-4ac6-40f0-ab8d-25cbdb2f73db",
+    "Username": "akash1216",
+    "PasswordHash": "vreUGFlcueK\u002BUc\u002BzeF58bSuThlbD83Ag\u002BDsGITY7XVc=",
+    "Salt": "OhiHHMnwc6Sgq8R9sKmJIg==",
+    "CreatedAt": "2026-02-28T21:00:38.8921170Z"
+  },
+  {
+    "Id": "293fa3bd-69ff-491a-b4e0-28789b209570",
+    "Username": "akash",
+    "PasswordHash": "451tqF/6\u002BTuypWVAhd/YtuwxsfupeGv6IDvsbK9qd48=",
+    "Salt": "g2Avr3SudvlkbjA1u2bs5A==",
+    "CreatedAt": "2026-02-28T21:01:15.8055430Z"
+  },
+  {
+    "Id": "e59f99e3-439c-457f-8ddd-3265b8bb0768",
+    "Username": "testuser2",
+    "PasswordHash": "WYYwL7rJUmQYOFVj/gyQ/c7hFpiIB2V9RNXGk59gh/Q=",
+    "Salt": "1uOTRtHwZC7abH/BYuuJVA==",
+    "CreatedAt": "2026-02-28T21:01:49.5284110Z"
+  },
+  {
+    "Id": "76abcc48-2f5f-453b-9a58-2b4d7b01a59d",
+    "Username": "testuser3",
+    "PasswordHash": "D4L1zeOh45Nt2pXYKjXM1GV4GojZSxeDPq\u002BcXQzYYPs=",
+    "Salt": "bZbKEM41QyVTfgIAP4iK7Q==",
+    "CreatedAt": "2026-02-28T21:02:10.4414590Z"
+  },
+  {
+    "Id": "c71a7a1d-fea3-41d7-8b86-6ae37a7df797",
+    "Username": "uiTest",
+    "PasswordHash": "k4GpXVio97cpAXLSAdfvzm7BQie4iYD3y9oBVNsu6Rc=",
+    "Salt": "oYZJUsljqvliKrM7L8mrzg==",
+    "CreatedAt": "2026-02-28T21:02:38.1206240Z"
+  },
+  {
+    "Id": "f54d2a5c-8d55-43ac-9ca6-a91ece6844ed",
+    "Username": "debuguser",
+    "PasswordHash": "XGFP/70DIJKV5k64J5o/BDEKSGtUGNJwVif0hCmHj0o=",
+    "Salt": "\u002BAEMG7UTJlr55xrCmoaxJA==",
+    "CreatedAt": "2026-02-28T21:05:11.9911520Z"
+  },
+  {
+    "Id": "293c0674-7c15-49b9-8eae-359b7ab19bfa",
+    "Username": "newplayer99",
+    "PasswordHash": "MCNbO3uE4szwB7IURjWfCmz4rahLTH9uw\u002BFhpZPywIk=",
+    "Salt": "h4COFo7T4J/3y4t7lYN2yg==",
+    "CreatedAt": "2026-02-28T21:13:43.9462280Z"
+  },
+  {
+    "Id": "85478afc-8ba8-4f18-b015-074caf20e8eb",
+    "Username": "diya",
+    "PasswordHash": "PNPhoGcWoEWLqxZEZvueLMMz2zy3pFTOoaoaqexCfog=",
+    "Salt": "u3TUCUVi/qF1U7WC2ahFhQ==",
+    "CreatedAt": "2026-02-28T21:15:02.9889930Z"
+  }
+]
